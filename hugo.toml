@@ -1,5 +1,5 @@
 baseURL = 'https://blog.rs64.net/'
-languageCode = 'ja-jp'
+locale = "ja-jp"
 title = 'Reina_Sakiriaの雑多なブログ'
 theme = 'hugo-paper'
 copyright = "© 2025, Reina_Sakiria"
